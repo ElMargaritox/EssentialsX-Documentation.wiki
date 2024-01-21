@@ -2,7 +2,7 @@
 
 [Puede adquirir el plugin desde unturned store](https://unturnedstore.com/products/353)
 ***
-**Comandos y funciones incluidos con el plugin**
+**Comandos y funciones incluidos con el plugin:**
 
  - Kits
  - VoteDayNight
