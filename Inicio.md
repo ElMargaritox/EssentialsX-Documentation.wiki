@@ -1,0 +1,1 @@
+Bienvenido a la guía de EssentialsX en español.
